@@ -1,4 +1,4 @@
-# 🔥🔥🔥 KGS-GCN: Kinematics-Driven Gaussian Splatting and Probabilistic Topology for Skeleton-Based Action Recognition
+# 🔥🔥🔥 [ISJ 2026] KGS-GCN: Kinematics-Driven Gaussian Splatting and Probabilistic Topology for Skeleton-Based Action Recognition
 
 <p align="center">
   <a href="https://ieeexplore.ieee.org/abstract/document/11602683"><img src="https://img.shields.io/badge/IEEE-Sensors%20Journal-blue" alt="IEEE"></a>
